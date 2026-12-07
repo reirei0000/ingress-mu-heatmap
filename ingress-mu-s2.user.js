@@ -2,8 +2,10 @@
 // @id             iitc-plugin-mu-s2-calc@reirei0000
 // @name           IITC plugin: S2 MU Calculator & Cell Overlay
 // @category       Info
-// @version        0.1.0
+// @version        0.2.0
 // @namespace      https://github.com/reirei0000/ingress-mu-heatmap
+// @updateURL      https://github.com/reirei0000/ingress-mu-heatmap/raw/main/ingress-mu-s2.user.js
+// @downloadURL    https://github.com/reirei0000/ingress-mu-heatmap/raw/main/ingress-mu-s2.user.js
 // @description    [Experimental] Highlight S2 covering cells (max 20, L6-L13) and estimate MU for a 3-portal control field using GRUMP v1 shards.
 // @match          https://intel.ingress.com/*
 // @grant          none
@@ -679,7 +681,7 @@ function wrapper(plugin_info) {
         const bounds = this._map.getBounds();
         const south = bounds.getSouth(), north = bounds.getNorth();
         const west = bounds.getWest(), east = bounds.getEast();
-        const showLabels = heatmapShowLabels && zoom >= 15;
+        const showLabels = heatmapShowLabels && zoom >= 14;
 
         if (zoom <= 6) {
           this._drawCellList(worldData.l6.idx, worldData.l6.val, 6, 0, south, north, west, east, false);
@@ -1238,7 +1240,7 @@ function wrapper(plugin_info) {
               <option value="step12_1000"${heatmapPaletteKey === "step12_1000" ? " selected" : ""}>12段階 (1,000刻み)</option>
               <option value="step6_2000"${heatmapPaletteKey === "step6_2000" ? " selected" : ""}>6段階 (2,000刻み)</option>
             </select>
-            <label><input id="mu-s2-hm-labels" type="checkbox"${heatmapShowLabels ? " checked" : ""}> 拡大時数値(z≧15)</label>
+            <label><input id="mu-s2-hm-labels" type="checkbox"${heatmapShowLabels ? " checked" : ""}> 拡大時数値(z≧14)</label>
           </div>
         </div>
         <div id="mu-s2-summary" style="margin-top:8px;line-height:1.45;"></div>
