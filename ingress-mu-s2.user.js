@@ -2,7 +2,7 @@
 // @id             iitc-plugin-mu-s2-calc@reirei0000
 // @name           IITC plugin: S2 MU Calculator & Cell Overlay
 // @category       Info
-// @version        0.2.0
+// @version        0.2.1
 // @namespace      https://github.com/reirei0000/ingress-mu-heatmap
 // @updateURL      https://github.com/reirei0000/ingress-mu-heatmap/raw/main/ingress-mu-s2.user.js
 // @downloadURL    https://github.com/reirei0000/ingress-mu-heatmap/raw/main/ingress-mu-s2.user.js
@@ -589,9 +589,9 @@ function wrapper(plugin_info) {
   // 2.5 S2 Density Heatmap Overlay Layer (L6 / L8 / L13)
   // ==========================================================================
   const COLORS_12 = [
-    "#0000b8", "#0055ff", "#00aaff", "#00ffff",
-    "#00ff88", "#00ee00", "#99ff00", "#ffff00",
-    "#ffaa00", "#ff4400", "#e60026", "#9600c8",
+    "#ffffcc", "#ffeda0", "#fed976", "#feb24c",
+    "#fd8d3c", "#fc4e2a", "#e31a1c", "#bd0026",
+    "#800026", "#5c004b", "#3a0057", "#1e003d",
   ];
   const PALETTES = {
     step12_detail: {
